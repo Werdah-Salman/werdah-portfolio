@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Werdah Salman | Electrical Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Canvas for stars & circuit -->
+  <canvas id="circuit-canvas"></canvas>
+
+  <!-- Floating Shapes -->
+  <div class="floating-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+
+  <nav id="navbar">
+    <div class="logo">Werdah Salman</div>
+    <button id="theme-toggle">🌙</button>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="hero-name">Werdah Salman</h1>
+      <div class="hero-subtitle">
+        <span id="animated-text"></span> <span class="cursor">🤖</span>
+      </div>
+      <p class="hero-description">
+        Passionate about designing solutions that bridge technology and real-world challenges.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-secondary">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="fade-in">
+    <div class="section-container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Hi! I'm Werdah Salman, a rising sophomore at NUST pursuing a degree in Electrical Engineering. I have experience in programming with Python, C++, HTML, and basic Java.</p>
+          <p>I'm also proficient in circuit design and simulation tools such as Proteus and LTspice, and I enjoy working on hardware projects using Arduino. I'm always eager to learn, collaborate, and take on new challenges. Feel free to reach out!</p>
+        </div>
+        <div class="about-cards">
+          <div class="strength-card">💡 Problem Solving</div>
+          <div class="strength-card">🔬 Critical Thinking</div>
+          <div class="strength-card">🤝 Teamwork</div>
+          <div class="strength-card">🌱 Continuous Learning</div>
+          <div class="strength-card">🎯 Leadership</div>
+          <div class="strength-card">⚡ Adaptability</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="fade-in">
+    <div class="section-container">
+      <h2 class="section-title">Education</h2>
+      <div class="education-card">
+        <div class="edu-header">
+          <div>
+            <h3 class="edu-university">National University of Sciences & Technology (NUST)</h3>
+            <p class="edu-degree">Bachelor of Engineering — Electrical Engineering</p>
+            <p class="edu-date">2025 — 2029</p>
+          </div>
+          <div class="edu-badge">In Progress</div>
+        </div>
+        <div class="edu-courses">
+          <h4>Relevant Coursework</h4>
+          <div class="courses-grid">
+            <span class="course-tag">Circuit Analysis</span>
+            <span class="course-tag">Digital Logic Design</span>
+            <span class="course-tag">Electronics</span>
+            <span class="course-tag">Signals & Systems</span>
+            <span class="course-tag">Control Systems</span>
+            <span class="course-tag">Electromagnetics</span>
+            <span class="course-tag">Embedded Systems</span>
+            <span class="course-tag">Engineering Mathematics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="fade-in">
+    <div class="section-container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skills-category">
+          <h3 class="skills-cat-title">Programming</h3>
+          <div class="skills-list">
+            <div class="skill-item">Python</div>
+            <div class="skill-item">C++</div>
+            <div class="skill-item">HTML</div>
+            <div class="skill-item">Java (Basic)</div>
+            <div class="skill-item">Embedded C</div>
+          </div>
+        </div>
+        <div class="skills-category">
+          <h3 class="skills-cat-title">Hardware & Tools</h3>
+          <div class="skills-list">
+            <div class="skill-item">Arduino</div>
+            <div class="skill-item">Proteus</div>
+            <div class="skill-item">LTspice</div>
+            <div class="skill-item">Circuit Design</div>
+          </div>
+        </div>
+        <div class="skills-category">
+          <h3 class="skills-cat-title">Engineering</h3>
+          <div class="skills-list">
+            <div class="skill-item">Circuit Analysis</div>
+            <div class="skill-item">Digital Logic</div>
+            <div class="skill-item">PCB Design</div>
+            <div class="skill-item">Control Systems</div>
+            <div class="skill-item">AutoCAD</div>
+          </div>
+        </div>
+        <div class="skills-category">
+          <h3 class="skills-cat-title">Professional</h3>
+          <div class="skills-list">
+            <div class="skill-item">Technical Writing</div>
+            <div class="skill-item">Research</div>
+            <div class="skill-item">Team Leadership</div>
+            <div class="skill-item">Project Management</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <div class="section-container">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-desc">I'm always open to new opportunities, collaborations, and conversations. Feel free to reach out!</p>
+          <a href="mailto:werdah.salman@gmail.com" class="contact-email">
+            📧 werdah.salman@gmail.com
+          </a>
+        </div>
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" class="form-input" />
+          <input type="email" placeholder="Your Email" class="form-input" />
+          <input type="text" placeholder="Subject" class="form-input" />
+          <textarea placeholder="Your Message" class="form-input form-textarea"></textarea>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <p class="footer-name">Werdah Salman</p>
+      <p class="footer-copy">© 2025 Werdah Salman · Electrical Engineering Student at NUST</p>
+      <a href="#hero" class="back-to-top">↑ Back to Top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+<!-- Scroll Progress Bar -->
+<div id="progress-bar"></div>
+</html>
